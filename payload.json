@@ -1,0 +1,77 @@
+{
+  "content": "",
+  "flags": 32768,
+  "components": [
+    {
+      "type": 17,
+      "accentColor": "hsla(237, calc(var(--saturation-factor, 1) * 66.3%), 61.6%, 1)",
+      "components": [
+        {
+          "type": 12,
+          "items": [
+            {
+              "media": {
+                "url": "https://images-ext-1.discordapp.net/external/7s1vku7pGeIKQIkFWwJqPMTpncJvWrFiM9YVK8E-RJo/https/chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNmExMjE1OTlmMzE0ODE5MWE5OGNhOGE5ZTc0ZTA3MTE6c2VkaW1lbnQ6Ly9kOTFlYmVhOGEyOWU2NWUjZmlsZV8wMDAwMDAwMDM3Yjg3MjBhYjQ5MWY5ZDk3OGUzZTdhNyNtZCIsInRzIjoiMjA1OTYiLCJwIjoicHlpIiwiY2lkIjoiMSIsInNpZyI6Ijg1OWQwMWY1Nzg4NTJlNmZhYzdkZmQ2NmRmNDZiYzQ3NjA0ZmZlNDRjMWYyODQzNGQ5NTg4M2Q4NGFjODBlMzEiLCJ2IjoiMCIsImdpem1vX2lkIjpudWxsLCJjcyI6bnVsbCwiY2RuIjpudWxsLCJmbiI6bnVsbCwiY2QiOm51bGwsImNwIjpudWxsLCJtYSI6bnVsbH0%3D?format=webp&width=1872&height=624"
+              }
+            }
+          ]
+        },
+        {
+          "type": 14,
+          "divider": true,
+          "spacing": 1
+        },
+        {
+          "type": 10,
+          "content": "# Summer Holidays 2026\n<:discord_gift:1505486985471463614> This is a **limited-time** Event, which will end <t:1781074800:R> ( <t:1781074800:f> )"
+        },
+        {
+          "type": 14,
+          "divider": true,
+          "spacing": 1
+        },
+        {
+          "type": 9,
+          "components": [
+            {
+              "type": 10,
+              "content": "# <:our1:1506692072663679048><:our2:1506692056653762570><:our3:1506692052258127963><:our4:1506692053549973525><:our5:1506692061447847938><:s_:1506692065898266766><:blurpleline:1506692055152328795><:blurpleline:1506692055152328795><:blurpleline:1506692055152328795>\n<:ARROW_RED:1505486967322710077> <@&1501856994280210584> = **Nitro Basic 1 Month** <:nitrobsc:1506692059745095860> \n <:ARROW_RED:1505486967322710077> <@&1501857000718471260> = **Nitro Boost 1 Month** <:nitrobst:1506692070499287141>\n\n <:ARROW_RED:1505486967322710077> <@&1501857004354797702> = **Nitro Basic 1 Year** <:nitrobsc:1506692059745095860>\n <:ARROW_RED:1505486967322710077> <@&1501857008545173504> = **Nitro Boost 1 Year** <:nitrobst:1506692070499287141> "
+            }
+          ],
+          "accessory": {
+            "type": 11,
+            "media": {
+              "url": "https://files.catbox.moe/j9hh1f.gif"
+            }
+          }
+        },
+        {
+          "type": 14,
+          "divider": true,
+          "spacing": 1
+        },
+        {
+          "type": 10,
+          "content": "# <:no:1506692055194271787><:ti:1506692062882566196><:ce:1506692067114614825><:faf:1506692064400904365><:blurpleline:1506692055152328795><:blurpleline:1506692055152328795>\n<:inviteh:1507480931131326635> `-` Inviting alts/bot accounts will get you **banned.**\n <:arrowpurple:1506692068796272802> `-` Failure to follow [Discord's Terms of Service](https://discord.com/terms) may result in __removal__ from the event."
+        },
+        {
+          "type": 1,
+          "components": [
+            {
+              "type": 2,
+              "style": 5,
+              "url": "https://discord.com/channels/1505483114112356454/1507481161473986640",
+              "label": " How To Invite"
+            },
+            {
+              "type": 2,
+              "style": 5,
+              "url": "https://discord.com/channels/1505483114112356454/1505483114636382313",
+              "label": " Are We Legit?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

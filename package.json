@@ -1,0 +1,15 @@
+{
+  "name": "discord-nitro-event",
+  "version": "1.0.0",
+  "description": "Discord Nitro Event bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "send": "node send.js",
+    "edit": "node send.js edit",
+    "delete": "node send.js delete"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4"
+  }
+}
